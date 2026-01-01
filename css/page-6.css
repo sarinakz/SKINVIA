@@ -1,0 +1,17 @@
+.page-six-childs {
+  img {
+    border: 2px solid #cc857f;
+  }
+  h2 {
+    color: #cc857f;
+    font-size: larger;
+    font-weight: bold;
+  }
+  p {
+    color: #5f5a56;
+  }
+  a {
+    color: #cc857f;
+    font-weight: bolder;
+  }
+}

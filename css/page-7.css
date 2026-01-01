@@ -1,0 +1,22 @@
+.page-seven-parent {
+  margin: 80px;
+}
+.page-seven-childs {
+  img {
+    width: 708px;
+    height: 506px;
+  }
+  h2 {
+    color: #cc857f;
+    font-size: larger;
+    font-weight: bold;
+    font-size: 2rem;
+  }
+  p {
+    color: #5F5A56;
+  }
+  a {
+    color: #cc857f;
+    font-weight: bolder;
+  }
+}

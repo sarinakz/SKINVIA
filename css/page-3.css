@@ -1,0 +1,23 @@
+.page-three-box {
+  border: 2px solid #cc857f;
+  padding: 20px;
+  height: 395px;
+  h2 {
+    color: #cc857f;
+    font-weight: bold;
+    font-size: 30px;
+  }
+  p {
+    color: #cc857f;
+  }
+}
+.page-three-btn {
+  width: 117px;
+  background-color: #cc857f;
+  border-radius: 20px;
+  padding: 6px;
+  color: #fff;
+  &:hover {
+    background-color: #ce685f;
+  }
+}

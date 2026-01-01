@@ -1,0 +1,15 @@
+.page-ten-childs {
+  img {
+    width: 232px;
+    height: 222px;
+    border: 2px solid #cc857f;
+  }
+  h4,
+  p {
+    color: #5f5a56;
+  }
+  a {
+    color: #cc857f;
+    font-weight: bolder;
+  }
+}

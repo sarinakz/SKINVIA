@@ -1,0 +1,12 @@
+.page-nine-childs {
+  h2 {
+    color: #cc857f;
+    font-size: larger;
+    font-weight: bold;
+    font-size: 2rem;
+  }
+  p {
+    color: #5f5a56;
+    text-align: justify;
+  }
+}

@@ -1,0 +1,19 @@
+.page-five-grandchild {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  img {
+    width: 334px;
+    height: 318px;
+  }
+  h3 {
+    color: #5f5a56;
+    
+  }
+  a {
+    color: #bf6159;
+  }
+}

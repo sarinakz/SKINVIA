@@ -1,0 +1,17 @@
+@import url(./page-2-slider-1.css);
+@import url(./page-2-slider-2.css);
+@import url(./page-3.css);
+@import url(./page-5.css);
+@import url(./page-6.css);
+@import url(./page-7.css);
+@import url(./page-8.css);
+@import url(./page-9.css);
+@import url(./page-10.css);
+@import url(./footer.css);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+/* # sourceMappingURL=main.css.map */
